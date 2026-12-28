@@ -6,6 +6,7 @@
 layer = -1
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1049527843]
+modulate = Color(0.051758997, 0.5878592, 0.7680454, 1)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
