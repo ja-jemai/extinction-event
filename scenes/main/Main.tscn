@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://btcj82h8ycdhs"]
+
+[ext_resource type="PackedScene" uid="uid://dbb8ebd2ovdac" path="res://scenes/environment/bg.tscn" id="1_q24mn"]
+[ext_resource type="Texture2D" uid="uid://dvyknius68wnt" path="res://assets/Ocean Basin Transparent.png" id="2_gyg6b"]
+[ext_resource type="PackedScene" uid="uid://bhekwdyhiha3i" path="res://scenes/player/player.tscn" id="3_dc040"]
+
+[node name="Main" type="Node2D" unique_id=2129206245]
+
+[node name="BG" parent="." unique_id=823031832 instance=ExtResource("1_q24mn")]
+
+[node name="World" type="Node2D" parent="." unique_id=283415310]
+
+[node name="Terrain" type="Node2D" parent="World" unique_id=270852017]
+
+[node name="Sprite2D" type="Sprite2D" parent="World/Terrain" unique_id=271975738]
+centered = false
+
+[node name="Obstacles" type="Node2D" parent="World" unique_id=1580246581]
+
+[node name="Sprite2D" type="Sprite2D" parent="World/Obstacles" unique_id=1522870830]
+scale = Vector2(5, 5)
+texture = ExtResource("2_gyg6b")
+
+[node name="fih" parent="World" unique_id=306980075 instance=ExtResource("3_dc040")]
+position = Vector2(1, -1)

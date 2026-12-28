@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dbb8ebd2ovdac"]
+
+[ext_resource type="Texture2D" uid="uid://dnxc8unigx1nq" path="res://assets/Main Bg.png" id="1_npmyb"]
+
+[node name="BG" type="CanvasLayer" unique_id=823031832]
+layer = -1
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1049527843]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_npmyb")
+expand_mode = 1

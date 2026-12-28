@@ -4,6 +4,7 @@ extends CharacterBody2D
 
 var is_swimming := false
 var move_direction := Vector2.ZERO
+var facing_direction := Vector2.RIGHT
 
 func _input(event):
     if event is InputEventMouseButton:
@@ -11,17 +12,15 @@ func _input(event):
             is_swimming = event.pressed
 
 func _physics_process(_delta):
-
     if is_swimming:
         var mouse_position = get_global_mouse_position()
-
-        move_direction = (
-            mouse_position - global_position
-        ).normalized()
-
+        var direction_vector = mouse_position - global_position
+        if direction_vector.length() > 30.0:
+            move_direction = direction_vector.normalized()
+        else:
+            move_direction = direction_vector.normalized() * direction_vector.length() / 30
     else:
         move_direction = Vector2.ZERO
-
+        
     velocity = move_direction * move_speed
-
     move_and_slide()
