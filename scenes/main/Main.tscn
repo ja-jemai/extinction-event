@@ -5,11 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://dvyknius68wnt" path="res://assets/Ocean Basin Transparent.png" id="2_gyg6b"]
 [ext_resource type="PackedScene" uid="uid://bhekwdyhiha3i" path="res://scenes/player/player.tscn" id="3_dc040"]
 
-[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_kw0id"]
-
 [node name="Main" type="Node2D" unique_id=2129206245]
-modulate = Color(0, 1, 1, 1)
-material = SubResource("CanvasItemMaterial_kw0id")
 
 [node name="UI" parent="." unique_id=915124489 instance=ExtResource("1_gyg6b")]
 
