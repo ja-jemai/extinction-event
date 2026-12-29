@@ -11,7 +11,6 @@ signal died
 @export var max_health: float = 100.0
 @export var max_stamina: float = 100.0
 @export var attack_damage: float = 10.0
-@export var turn_speed: float = 8.0
 
 var health: float
 var stamina: float 
@@ -21,6 +20,7 @@ var move_direction := Vector2.ZERO
 var move_sensitivity_radius := 30
 var wobble_intensity := 0.05
 var wobble_speed := 5
+var turn_speed: float = 12.0
 
 var phase_angle := 0.0
 
