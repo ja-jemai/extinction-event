@@ -1,3 +1,54 @@
 [gd_scene format=3 uid="uid://busiuwnqys4wj"]
 
-[node name="main_menu" type="Node2D" unique_id=1330889678]
+[ext_resource type="Texture2D" uid="uid://b1qan7k2ci0v" path="res://assets/main menu.png" id="1_sd5it"]
+[ext_resource type="Script" uid="uid://suutx1xi5vnp" path="res://scripts/main_menu.gd" id="1_w6ykx"]
+[ext_resource type="Texture2D" uid="uid://l3v834r1robs" path="res://assets/button_1.png" id="2_byqcc"]
+[ext_resource type="Texture2D" uid="uid://bfm12caij1gla" path="res://assets/button_2.png" id="3_w6ykx"]
+
+[node name="main_menu" type="Control" unique_id=1773162260]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_w6ykx")
+
+[node name="MainMenu" type="TextureRect" parent="." unique_id=1843977541]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1403.6587
+offset_bottom = 789.0244
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.82, 0.82)
+texture = ExtResource("1_sd5it")
+
+[node name="MenuContainer" type="Control" parent="." unique_id=1852348508]
+anchors_preset = 0
+offset_left = 1.0
+offset_top = -1.0
+offset_right = 1463.0
+offset_bottom = 872.0
+
+[node name="StartButton" type="TextureButton" parent="MenuContainer" unique_id=1753414704]
+layout_mode = 0
+offset_left = 165.0
+offset_top = 332.00003
+offset_right = 682.0
+offset_bottom = 499.00003
+scale = Vector2(0.7, 0.7)
+texture_normal = ExtResource("2_byqcc")
+texture_pressed = ExtResource("2_byqcc")
+texture_hover = ExtResource("2_byqcc")
+
+[node name="LeaveButton" type="TextureButton" parent="MenuContainer" unique_id=553385872]
+layout_mode = 0
+offset_left = 627.99994
+offset_top = 332.00003
+offset_right = 1148.0
+offset_bottom = 503.00003
+scale = Vector2(0.7, 0.7)
+texture_normal = ExtResource("3_w6ykx")
+texture_pressed = ExtResource("3_w6ykx")
+texture_hover = ExtResource("3_w6ykx")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1853132272]

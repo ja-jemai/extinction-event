@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://bbq8lshne1umy"]
+
+[ext_resource type="Script" uid="uid://b5t2n51tfe5ia" path="res://scripts/loading_screen.gd" id="1_2pu82"]
+[ext_resource type="Texture2D" uid="uid://gg8bmeffb6o6" path="res://assets/Fih/fih animation/fih_frame (1).png" id="1_b8ntw"]
+[ext_resource type="Texture2D" uid="uid://d2xwqokdcwh2x" path="res://assets/Fih/fih animation/fih_frame (2).png" id="2_2pu82"]
+[ext_resource type="Texture2D" uid="uid://10yhcv1ej21e" path="res://assets/Fih/fih animation/fih_frame (3).png" id="3_l3gq4"]
+[ext_resource type="Texture2D" uid="uid://uy8edes7r2ad" path="res://assets/Fih/fih animation/fih_frame (4).png" id="4_sthe8"]
+[ext_resource type="Texture2D" uid="uid://lms507jjygkr" path="res://assets/Fih/fih animation/fih_frame (5).png" id="5_5love"]
+[ext_resource type="Texture2D" uid="uid://cvhlfu2h700pq" path="res://assets/Fih/fih animation/fih_frame (6).png" id="6_lxel4"]
+[ext_resource type="Texture2D" uid="uid://b6darppiu6bo6" path="res://assets/Fih/fih animation/fih_frame (7).png" id="7_bbhcr"]
+[ext_resource type="Texture2D" uid="uid://coscox73ii76o" path="res://assets/Fih/fih animation/fih_frame (8).png" id="8_s5bq4"]
+[ext_resource type="Texture2D" uid="uid://bdg2tifx5epx7" path="res://assets/Fih/fih animation/fih_frame (9).png" id="9_vvlqp"]
+[ext_resource type="Texture2D" uid="uid://bishiykgulegp" path="res://assets/Fih/fih animation/fih_frame (10).png" id="10_xkqx4"]
+[ext_resource type="Texture2D" uid="uid://7nut4py8iyie" path="res://assets/Fih/fih animation/fih_frame (11).png" id="11_0xsdd"]
+[ext_resource type="Texture2D" uid="uid://h24153yo0x4v" path="res://assets/Fih/fih animation/fih_frame (12).png" id="12_e6t8u"]
+[ext_resource type="Texture2D" uid="uid://bv4wptd1ji6jw" path="res://assets/Fih/fih animation/fih_frame (13).png" id="13_wpc2v"]
+[ext_resource type="Texture2D" uid="uid://b00tfcfvag7x1" path="res://assets/Fih/fih animation/fih_frame (14).png" id="14_b0rsr"]
+[ext_resource type="Texture2D" uid="uid://c8sng14ciyffw" path="res://assets/Fih/fih animation/fih_frame (15).png" id="15_egv82"]
+[ext_resource type="Texture2D" uid="uid://df6j1w6h0sotd" path="res://assets/Fih/fih animation/fih_frame (16).png" id="16_p8dra"]
+[ext_resource type="Texture2D" uid="uid://ntb6b2h7hitk" path="res://assets/Fih/fih animation/fih_frame (17).png" id="17_1bxo2"]
+[ext_resource type="Texture2D" uid="uid://ktp87f3scxay" path="res://assets/Fih/fih animation/fih_frame (18).png" id="18_po7o2"]
+[ext_resource type="Texture2D" uid="uid://lfjwb58p7ddl" path="res://assets/Fih/fih animation/fih_frame (19).png" id="19_gqufu"]
+[ext_resource type="Texture2D" uid="uid://dnalfoqf81onn" path="res://assets/Fih/fih animation/fih_frame (20).png" id="20_h75er"]
+[ext_resource type="Texture2D" uid="uid://dv0pfklnvmwmm" path="res://assets/Fih/fih animation/fih_frame (21).png" id="21_uf7ey"]
+[ext_resource type="Texture2D" uid="uid://cj35rwsbmui7a" path="res://assets/Fih/fih animation/fih_frame (22).png" id="22_ghms1"]
+[ext_resource type="Texture2D" uid="uid://dpydbwhdsj1ar" path="res://assets/Fih/fih animation/fih_frame (23).png" id="23_ccbjl"]
+[ext_resource type="Texture2D" uid="uid://da1jmahhu1pmw" path="res://assets/Fih/fih animation/fih_frame (24).png" id="24_wakn1"]
+[ext_resource type="Texture2D" uid="uid://ci1l8cj6jkrm7" path="res://assets/Fih/fih animation/fih_frame (25).png" id="25_bg5op"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7wxwi"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_b8ntw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_2pu82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_l3gq4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_sthe8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_5love")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_lxel4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_bbhcr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_s5bq4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_vvlqp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_xkqx4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_0xsdd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_e6t8u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_wpc2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_b0rsr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_egv82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_p8dra")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_1bxo2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_po7o2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_gqufu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_h75er")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_uf7ey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ghms1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_ccbjl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_wakn1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_bg5op")
+}],
+"loop": 1,
+"name": &"swim",
+"speed": 60.0
+}]
+
+[node name="loading screen" type="Control" unique_id=1506297158]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_2pu82")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1108211723]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="LoadingFih" type="AnimatedSprite2D" parent="." unique_id=1371684600]
+position = Vector2(1095, 591)
+sprite_frames = SubResource("SpriteFrames_7wxwi")
+animation = &"swim"
+autoplay = "swim"

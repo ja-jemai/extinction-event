@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Extinction Event"
-run/main_scene="uid://btcj82h8ycdhs"
+run/main_scene="uid://busiuwnqys4wj"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 
