@@ -5,8 +5,10 @@
 [ext_resource type="Texture2D" uid="uid://dvyknius68wnt" path="res://assets/Ocean Basin Transparent.png" id="2_gyg6b"]
 [ext_resource type="PackedScene" uid="uid://bhekwdyhiha3i" path="res://scenes/player/player.tscn" id="3_dc040"]
 [ext_resource type="PackedScene" uid="uid://dbkeisun2kk4p" path="res://scenes/enemies/giant_jellyfish.tscn" id="5_dc040"]
+[ext_resource type="Script" path="res://scripts/main.gd" id="6_gyg6b"]
 
 [node name="Main" type="Node2D" unique_id=2129206245]
+script = ExtResource("6_gyg6b")
 
 [node name="UI" parent="." unique_id=915124489 instance=ExtResource("1_gyg6b")]
 
