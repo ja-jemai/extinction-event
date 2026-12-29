@@ -4,8 +4,10 @@
 [ext_resource type="PackedScene" uid="uid://dbb8ebd2ovdac" path="res://scenes/environment/bg.tscn" id="1_q24mn"]
 [ext_resource type="Texture2D" uid="uid://dvyknius68wnt" path="res://assets/Ocean Basin Transparent.png" id="2_gyg6b"]
 [ext_resource type="PackedScene" uid="uid://bhekwdyhiha3i" path="res://scenes/player/player.tscn" id="3_dc040"]
+[ext_resource type="Script" path="res://scripts/main.gd" id="4-main"]
 
 [node name="Main" type="Node2D" unique_id=2129206245]
+script = ExtResource("4-main")
 
 [node name="UI" parent="." unique_id=915124489 instance=ExtResource("1_gyg6b")]
 
