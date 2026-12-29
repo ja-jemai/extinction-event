@@ -2,7 +2,7 @@ extends RigidBody2D
 
 var max_health: float = 100.0
 var health: float = max_health
-var attack: float = 10.0
+var attack: float = 50.0
 
 var time: float = 0.0
 var last_attacked: Dictionary

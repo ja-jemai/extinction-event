@@ -107,7 +107,6 @@ func take_damage(damage: float) -> void:
 
 func die() -> void:
 	is_dead = true
-	is_swimming = false
 	velocity = Vector2.ZERO
 
 	sprite.hide()

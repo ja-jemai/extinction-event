@@ -70,5 +70,10 @@ text = "Status: Alive"
 [node name="DeathLabel" type="Label" parent="PlayerStats" unique_id=1026506834]
 visible = false
 layout_mode = 2
-text = "YOU DIED"
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "YOU DIED
+Click me for a NEW dash ability!!!!111!!"
 horizontal_alignment = 1
+
+[connection signal="gui_input" from="PlayerStats/DeathLabel" to="." method="_on_revive_button_pressed"]
