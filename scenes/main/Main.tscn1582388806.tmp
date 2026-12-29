@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://btcj82h8ycdhs"]
+
+[ext_resource type="PackedScene" uid="uid://c50ebxakimwpv" path="res://scenes/ui/HUD.tscn" id="1_gyg6b"]
+[ext_resource type="PackedScene" uid="uid://dbb8ebd2ovdac" path="res://scenes/environment/bg.tscn" id="1_q24mn"]
+[ext_resource type="Texture2D" uid="uid://dvyknius68wnt" path="res://assets/Ocean Basin Transparent.png" id="2_gyg6b"]
+[ext_resource type="PackedScene" uid="uid://bhekwdyhiha3i" path="res://scenes/player/player.tscn" id="3_dc040"]
+[ext_resource type="PackedScene" uid="uid://dbkeisun2kk4p" path="res://scenes/enemies/giant_jellyfish.tscn" id="5_dc040"]
+[ext_resource type="Script" uid="uid://dj3tbnos21khu" path="res://scripts/main.gd" id="6_gyg6b"]
+
+[node name="Main" type="Node2D" unique_id=2129206245]
+script = ExtResource("6_gyg6b")
+
+[node name="UI" parent="." unique_id=915124489 instance=ExtResource("1_gyg6b")]
+
+[node name="BG" parent="." unique_id=823031832 instance=ExtResource("1_q24mn")]
+
+[node name="World" type="Node2D" parent="." unique_id=283415310]
+
+[node name="Terrain" type="Node2D" parent="World" unique_id=1580246581]
+
+[node name="Template" type="Sprite2D" parent="World/Terrain" unique_id=1522870830]
+visible = false
+position = Vector2(0, 800)
+scale = Vector2(4, 4)
+texture = ExtResource("2_gyg6b")
+
+[node name="Walls" type="StaticBody2D" parent="World/Terrain" unique_id=46674778]
+disable_mode = 1
+
+[node name="WallCollision1" type="CollisionPolygon2D" parent="World/Terrain/Walls" unique_id=1741962105]
+build_mode = 1
+polygon = PackedVector2Array(181, 67, 383, 58, 505, 30, 543, 31, 573, 42, 591, 31, 1010, 30, 1011, 1590, -1012, 1590, -1012, 1193, -928, 1200, -722, 1153, -695, 1015, -650, 935, -566, 917, -494, 893, -437, 890, -300, 812, -248, 823, -220, 855, -190, 914, -213, 996, -200, 1024, -207, 1038, -233, 1121, -220, 1143, -158, 1166, -160, 1183, -174, 1200, -273, 1238, -274, 1250, -250, 1337, -264, 1359, -268, 1422, -4, 1492, 210, 1335, 157, 1315, 158, 1295, 224, 1257, 323, 1240, 307, 1094, 315, 1065, 231, 1032, 206, 991, 209, 925, 161, 909, 157, 854, 240, 844, 242, 807, 249, 799, 469, 748, 482, 702, 416, 661, 414, 642, 378, 555, 370, 483, 213, 429, 201, 411, 206, 378, 220, 365, 307, 384, 421, 400, 505, 408, 530, 350, 398, 312, 381, 253, 357, 248, 372, 186, 495, 206, 841, 223, 849, 212, 908, 218, 911, 210, 985, 210, 965, 166, 943, 159, 910, 143, 821, 160, 608, 165, 554, 124, 450, 125, 440, 132, 397, 128, 394, 139, 273, 138, 255, 181, 225, 236, 170, 264, 151, 260, 162, 80)
+
+[node name="WallSprite1" type="Polygon2D" parent="World/Terrain/Walls/WallCollision1" unique_id=1017073670]
+color = Color(0, 0, 0, 0.9843137)
+polygon = PackedVector2Array(181, 67, 383, 58, 505, 30, 543, 31, 573, 42, 591, 31, 1010, 30, 1011, 1590, -1012, 1590, -1012, 1193, -928, 1200, -722, 1153, -695, 1015, -650, 935, -566, 917, -494, 893, -437, 890, -300, 812, -248, 823, -220, 855, -190, 914, -213, 996, -200, 1024, -207, 1038, -233, 1121, -220, 1143, -158, 1166, -160, 1183, -174, 1200, -273, 1238, -274, 1250, -250, 1337, -264, 1359, -268, 1422, -4, 1492, 210, 1335, 157, 1315, 158, 1295, 224, 1257, 323, 1240, 307, 1094, 315, 1065, 231, 1032, 206, 991, 209, 925, 161, 909, 157, 854, 240, 844, 242, 807, 249, 799, 469, 748, 482, 702, 416, 661, 414, 642, 378, 555, 370, 483, 213, 429, 201, 411, 206, 378, 220, 365, 307, 384, 421, 400, 505, 408, 530, 350, 398, 312, 381, 253, 357, 248, 372, 186, 495, 206, 841, 223, 849, 212, 908, 218, 911, 210, 985, 210, 965, 166, 943, 159, 910, 143, 821, 160, 608, 165, 554, 124, 450, 125, 440, 132, 397, 128, 394, 139, 273, 138, 255, 181, 225, 236, 170, 264, 151, 260, 162, 80)
+
+[node name="WallCollision2" type="CollisionPolygon2D" parent="World/Terrain/Walls" unique_id=1400956437]
+polygon = PackedVector2Array(-785, 297, -762, 222, -830, 178, -832, 152, -743, 156, -698, 181, -555, 201, -557, 231, -669, 229, -658, 287, -669, 312, -804, 330, -777, 393, -752, 405, -663, 421, -561, 351, -523, 351, -510, 366, -514, 376, -657, 449, -664, 463, -718, 492, -689, 547, -626, 552, -577, 586, -551, 647, -393, 660, -392, 642, -413, 565, -430, 562, -488, 522, -490, 507, -302, 500, -301, 539, -313, 551, -336, 563, -330, 616, -251, 632, -273, 670, -350, 698, -426, 699, -576, 692, -618, 716, -606, 802, -458, 775, -444, 780, -449, 804, -598, 853, -697, 863, -754, 854, -727, 916, -798, 1051, -860, 1110, -961, 1110, -1013, 1103, -1012, 313, -984, 302, -958, 281, -917, 280)
+
+[node name="WallSprite2" type="Polygon2D" parent="World/Terrain/Walls/WallCollision2" unique_id=695234625]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-785, 297, -762, 222, -830, 178, -832, 152, -743, 156, -698, 181, -555, 201, -557, 231, -669, 229, -658, 287, -669, 312, -804, 330, -777, 393, -752, 405, -663, 421, -561, 351, -523, 351, -510, 366, -514, 376, -657, 449, -664, 463, -718, 492, -689, 547, -626, 552, -577, 586, -551, 647, -393, 660, -392, 642, -413, 565, -430, 562, -488, 522, -490, 507, -302, 500, -301, 539, -313, 551, -336, 563, -330, 616, -251, 632, -273, 670, -350, 698, -426, 699, -576, 692, -618, 716, -606, 802, -458, 775, -444, 780, -449, 804, -598, 853, -697, 863, -754, 854, -727, 916, -798, 1051, -860, 1110, -961, 1110, -1013, 1103, -1012, 313, -984, 302, -958, 281, -917, 280)
+
+[node name="IslandCollision1" type="CollisionPolygon2D" parent="World/Terrain/Walls" unique_id=404720936]
+polygon = PackedVector2Array(-116, 717, 2, 719, 16, 733, 41, 744, 52, 811, 26, 840, 54, 875, 62, 924, 43, 943, -15, 928, -26, 914, -112, 864, -118, 850, -143, 828)
+
+[node name="IslandSprite1" type="Polygon2D" parent="World/Terrain/Walls/IslandCollision1" unique_id=229574587]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-116, 717, 2, 719, 16, 733, 41, 744, 52, 811, 26, 840, 54, 875, 62, 924, 43, 943, -15, 928, -26, 914, -112, 864, -118, 850, -143, 828)
+
+[node name="IslandCollision2" type="CollisionPolygon2D" parent="World/Terrain/Walls" unique_id=2106853903]
+polygon = PackedVector2Array(-38, 1047, -11, 1044, 54, 1062, 89, 1097, 160, 1097, 174, 1104, 171, 1122, 169, 1143, 140, 1143, 107, 1146, -16, 1169, -50, 1169, -68, 1163, -81, 1149, -84, 1118, -84, 1089)
+
+[node name="IslandSprite2" type="Polygon2D" parent="World/Terrain/Walls/IslandCollision2" unique_id=620986807]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-38, 1047, -11, 1044, 54, 1062, 89, 1097, 160, 1097, 174, 1104, 171, 1122, 169, 1143, 140, 1143, 107, 1146, -16, 1169, -50, 1169, -68, 1163, -81, 1149, -84, 1118, -84, 1089)
+
+[node name="fih" parent="World" unique_id=306980075 instance=ExtResource("3_dc040")]
+position = Vector2(0, 218)
+motion_mode = 0
+
+[node name="GiantJellyfish" parent="World" unique_id=384245114 instance=ExtResource("5_dc040")]
+position = Vector2(131, 397)
+freeze = true
+freeze_mode = 1
