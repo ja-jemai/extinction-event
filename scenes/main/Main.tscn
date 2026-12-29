@@ -12,7 +12,8 @@ script = ExtResource("6_gyg6b")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=493799331]
 
-[node name="hud" parent="UI" unique_id=915124489 instance=ExtResource("1_gyg6b")]
+[node name="hud" parent="UI" unique_id=915124489 node_paths=PackedStringArray("player") instance=ExtResource("1_gyg6b")]
+player = NodePath("../../World/fih")
 metadata/_edit_use_anchors_ = true
 
 [node name="BG" parent="." unique_id=823031832 instance=ExtResource("1_q24mn")]
@@ -62,8 +63,11 @@ polygon = PackedVector2Array(-38, 1047, -11, 1044, 54, 1062, 89, 1097, 160, 1097
 [node name="fih" parent="World" unique_id=306980075 instance=ExtResource("3_dc040")]
 position = Vector2(0, 218)
 motion_mode = 0
+safe_margin = 0.001
 
 [node name="GiantJellyfish" parent="World" unique_id=384245114 instance=ExtResource("5_dc040")]
 position = Vector2(131, 397)
 freeze = true
 freeze_mode = 1
+
+[connection signal="health_changed" from="World/fih" to="UI/hud" method="update_health"]

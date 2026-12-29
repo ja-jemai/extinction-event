@@ -67,13 +67,13 @@ value = 100.0
 layout_mode = 2
 text = "Status: Alive"
 
-[node name="DeathLabel" type="Label" parent="." unique_id=1026506834]
+[node name="DeathLabel" type="Label" parent="PlayerStats" unique_id=1026506834]
 visible = false
-layout_mode = 0
-offset_left = 358.00003
-offset_top = 242.0
-offset_right = 434.00003
-offset_bottom = 265.00006
-scale = Vector2(5.615, 5.615)
-text = "YOU DIED"
+layout_mode = 2
+mouse_filter = 0
+mouse_default_cursor_shape = 2
+text = "YOU DIED
+Click me for a NEW dash ability!!!!111!!"
 horizontal_alignment = 1
+
+[connection signal="gui_input" from="PlayerStats/DeathLabel" to="." method="_on_revive_button_pressed"]
