@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://c50ebxakimwpv"]
 
 [ext_resource type="Script" uid="uid://2kmte3hmur1l" path="res://scenes/ui/minimap_container.gd" id="1_kw0id"]
-[ext_resource type ="Script" uid="res://scripts/hud.gd" id="2_hud"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_527k5"]
 corner_radius_top_left = 100
@@ -10,7 +9,6 @@ corner_radius_bottom_right = 100
 corner_radius_bottom_left = 80
 
 [node name="HUD" type="CanvasLayer" unique_id=915124489]
-script = ExtResource("2_hud")
 
 [node name="RootControl" type="Control" parent="." unique_id=907675332]
 layout_mode = 3
@@ -40,33 +38,3 @@ render_target_update_mode = 4
 [node name="MinimapCamera" type="Camera2D" parent="RootControl/MinimapMask/Minimap Container/SubViewport" unique_id=1778940281]
 offset = Vector2(0, 800)
 zoom = Vector2(0.1, 0.1)
-
-[node name="PlayerStats" type="VBoxContainer" parent="RootControl"]
-offset_left = 30.0
-offset_top = 30.0
-offset_right = 230.0
-offset_bottom = 180.0
-theme_override_constants/separation = 8
-
-[node name="HealthLabel" type="Label" parent="RootControl/PlayerStats"]
-layout_mode = 2
-text = "Health 100 / 100"
-
-[node name="HealthBar" type="ProgressBar" parent="RootControl/PlayerStats"]
-custom_minimum_size = Vector2(200, 18)
-layout_mode = 2
-max_value = 100.0
-value = 100.0
-show_percentage = false
-
-[node name="StaminaLabel" type="Label" parent="RootControl/PlayerStats"]
-layout_mode = 2
-text = "Stamina 100 / 100"
-
-[node name="StaminaBar" type="ProgressBar" parent="RootControl/PlayerStats" unique_id=]
-custom_minimum_size = Vector2(200, 18)
-layout_mode = 2
-max_value = 100.0
-value = 100.0
-show_percentage = false
-
