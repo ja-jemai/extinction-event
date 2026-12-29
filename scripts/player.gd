@@ -31,7 +31,7 @@ func _physics_process(_delta):
 		
 		velocity += move_direction * move_acceleration * _delta
 		
-		sprite.rotation = direction_vector.angle() + sin(phase_angle)*wobble_intensity
+		rotation = direction_vector.angle() + sin(phase_angle)*wobble_intensity
 		
 		phase_angle += _delta * 2.0 * PI * wobble_speed
 	else:

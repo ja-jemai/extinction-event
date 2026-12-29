@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://dbb8ebd2ovdac" path="res://scenes/environment/bg.tscn" id="1_q24mn"]
 [ext_resource type="Texture2D" uid="uid://dvyknius68wnt" path="res://assets/Ocean Basin Transparent.png" id="2_gyg6b"]
 [ext_resource type="PackedScene" uid="uid://bhekwdyhiha3i" path="res://scenes/player/player.tscn" id="3_dc040"]
+[ext_resource type="PackedScene" uid="uid://dbkeisun2kk4p" path="res://scenes/enemies/giant_jellyfish.tscn" id="5_dc040"]
 
 [node name="Main" type="Node2D" unique_id=2129206245]
 
@@ -56,3 +57,8 @@ polygon = PackedVector2Array(-38, 1047, -11, 1044, 54, 1062, 89, 1097, 160, 1097
 [node name="fih" parent="World" unique_id=306980075 instance=ExtResource("3_dc040")]
 position = Vector2(0, 218)
 motion_mode = 0
+
+[node name="GiantJellyfish" parent="World" unique_id=384245114 instance=ExtResource("5_dc040")]
+position = Vector2(131, 397)
+freeze = true
+freeze_mode = 1

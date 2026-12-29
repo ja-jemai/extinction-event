@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dbkeisun2kk4p"]
+
+[ext_resource type="Texture2D" uid="uid://bpunsiow86u5l" path="res://assets/Enemies/temp_GiantJellyfish.png" id="1_6wtwf"]
+[ext_resource type="Script" uid="uid://cjmiq1j74eiis" path="res://scenes/enemies/giant_jellyfish.gd" id="1_vlkmx"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dc040"]
+radius = 12.0
+height = 42.0
+
+[node name="GiantJellyfish" type="RigidBody2D" unique_id=384245114]
+script = ExtResource("1_vlkmx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1698341945]
+scale = Vector2(0.34, 0.34)
+texture = ExtResource("1_6wtwf")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=334813194]
+position = Vector2(1, -42)
+shape = SubResource("CapsuleShape2D_dc040")
+
+[node name="ProgressBar" type="ProgressBar" parent="." unique_id=446542752]
+modulate = Color(1, 0.29000002, 0.29000002, 1)
+offset_left = -12.0
+offset_top = -75.0
+offset_right = 13.0
+offset_bottom = -69.0
+value = 100.0
+show_percentage = false
