@@ -28,84 +28,84 @@ var phase_angle := 0.0
 @onready var collision_shape := $CollisionShape2D
 
 func _ready():
-    health = max_health
-    stamina = max_stamina
+	health = max_health
+	stamina = max_stamina
 
-    health_changed.emit(health, max_health)
-    stamina_changed.emit(stamina, max_stamina)
+	health_changed.emit(health, max_health)
+	stamina_changed.emit(stamina, max_stamina)
 
 func _input(event):
-    if is_dead:
-        return
-    if event is InputEventMouseButton:
-        if event.button_index == MOUSE_BUTTON_LEFT:
-            is_swimming = event.pressed
+	if is_dead:
+		return
+	if event is InputEventMouseButton:
+		if event.button_index == MOUSE_BUTTON_LEFT:
+			is_swimming = event.pressed
 
 func _physics_process(delta):
-    if is_dead:
-        return
+	if is_dead:
+		return
 
-    if InputMap.has_action("attack") and Input.is_action_just_pressed("attack"):
-        attack()
+	if InputMap.has_action("attack") and Input.is_action_just_pressed("attack"):
+		attack()
 
-    if is_swimming:
-        # Hi jemai if ur reading this i made it more of an accelerating motion so its more slippery
-        
-        # Accelerate toward a particular point
-        # Set a max velocity cap
-        var mouse_position = get_global_mouse_position()
-        var direction_vector = mouse_position - global_position
-        move_direction = direction_vector.normalized() * min(direction_vector.length() / move_sensitivity_radius, 1)
-        
-        velocity += move_direction * move_acceleration * delta
-        
-        rotation = rotate_toward(rotation, direction_vector.angle(), turn_speed * delta)
-        
-        phase_angle += delta * 2.0 * PI * wobble_speed
-        
-        sprite.rotation = sin(phase_angle) * wobble_intensity
-        
-    else:
-        # Add friction; just put velocity toward zero
-        move_direction = Vector2.ZERO
-        velocity = velocity.move_toward(Vector2.ZERO, friction * delta)
-    
-    # Cap velocity at a particular speed
-    velocity = velocity.limit_length(max_speed)
-    
-    print("vel:", velocity, " wall:", is_on_wall())
-    print("phase_angle:", phase_angle)
-        
-    move_and_slide()
+	if is_swimming:
+		# Hi jemai if ur reading this i made it more of an accelerating motion so its more slippery
+		
+		# Accelerate toward a particular point
+		# Set a max velocity cap
+		var mouse_position = get_global_mouse_position()
+		var direction_vector = mouse_position - global_position
+		move_direction = direction_vector.normalized() * min(direction_vector.length() / move_sensitivity_radius, 1)
+		
+		velocity += move_direction * move_acceleration * delta
+		
+		rotation = rotate_toward(rotation, direction_vector.angle(), turn_speed * delta)
+		
+		phase_angle += delta * 2.0 * PI * wobble_speed
+		
+		sprite.rotation = sin(phase_angle) * wobble_intensity
+		
+	else:
+		# Add friction; just put velocity toward zero
+		move_direction = Vector2.ZERO
+		velocity = velocity.move_toward(Vector2.ZERO, friction * delta)
+	
+	# Cap velocity at a particular speed
+	velocity = velocity.limit_length(max_speed)
+	
+	print("vel:", velocity, " wall:", is_on_wall())
+	print("phase_angle:", phase_angle)
+		
+	move_and_slide()
 
 func attack() -> void:
-    if is_dead:
-        return
-    # Emit a signal to notify other nodes that an attack has been performed
-    var attack_position = global_position + Vector2(cos(rotation), sin(rotation)) * 20
-    var attack_direction = Vector2(cos(rotation), sin(rotation))
-    attack_performed.emit(attack_damage, attack_position, attack_direction)
+	if is_dead:
+		return
+	# Emit a signal to notify other nodes that an attack has been performed
+	var attack_position = global_position + Vector2(cos(rotation), sin(rotation)) * 20
+	var attack_direction = Vector2(cos(rotation), sin(rotation))
+	attack_performed.emit(attack_damage, attack_position, attack_direction)
 
 func take_damage(damage: float) -> void:
-    if is_dead:
-        return
-    health -= damage
-    health_changed.emit(health, max_health)
-    if health <= 0:
-        die()
+	if is_dead:
+		return
+	health -= damage
+	health_changed.emit(health, max_health)
+	if health <= 0:
+		die()
 
 func die() -> void:
-    is_dead = true
-    
-    is_dead = true
-    is_swimming = false
-    velocity = Vector2.ZERO
+	is_dead = true
+	
+	is_dead = true
+	is_swimming = false
+	velocity = Vector2.ZERO
 
-    sprite.hide()
+	sprite.hide()
 
-    collision_shape.set_deferred("disabled", true)
+	collision_shape.set_deferred("disabled", true)
 
-    died.emit()
+	died.emit()
 
-    set_physics_process(false)
-    set_process_input(false)
+	set_physics_process(false)
+	set_process_input(false)
