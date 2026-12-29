@@ -25,6 +25,5 @@ func update_stamina(current: float, maximum: float) -> void:
 	stamina_label.text = "Stamina: %.0f / %.0f" % [current, maximum]
 
 func show_death() -> void:
-
 	death_label.visible = true
 	status_label.text = "Status: Dead"

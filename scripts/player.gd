@@ -1,4 +1,4 @@
-extends CharacterBody2D
+class_name FihBody2D extends CharacterBody2D
 
 signal health_changed(current: float, maximum: float)
 signal stamina_changed(current: float, maximum: float)
@@ -73,8 +73,8 @@ func _physics_process(delta):
 	# Cap velocity at a particular speed
 	velocity = velocity.limit_length(max_speed)
 	
-	print("vel:", velocity, " wall:", is_on_wall())
-	print("phase_angle:", phase_angle)
+	#print("vel:", velocity, " wall:", is_on_wall())
+	#print("phase_angle:", phase_angle)
 		
 	move_and_slide()
 
@@ -91,12 +91,21 @@ func take_damage(damage: float) -> void:
 		return
 	health -= damage
 	health_changed.emit(health, max_health)
+	
+	var damage_flash_tween: Tween = create_tween()
+	
+	const total_duration: float = 0.2
+	const flashes: int = 3
+	
+	for i in flashes:
+		damage_flash_tween.tween_property(sprite, "modulate", Color.RED, total_duration/(flashes*2))
+		damage_flash_tween.tween_property(sprite, "modulate", Color.WHITE, total_duration/(flashes*2))
+		
+		
 	if health <= 0:
 		die()
 
 func die() -> void:
-	is_dead = true
-	
 	is_dead = true
 	is_swimming = false
 	velocity = Vector2.ZERO
