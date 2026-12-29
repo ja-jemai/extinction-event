@@ -20,7 +20,7 @@ var move_direction := Vector2.ZERO
 var move_sensitivity_radius := 30
 var wobble_intensity := 0.05
 var wobble_speed := 5
-var turn_speed: float = 12.0
+var turn_speed: float = 15.0
 
 var phase_angle := 0.0
 

@@ -50,9 +50,11 @@ func revive_player() -> void:
     player.max_speed = 300.0 # <-- replace with your property & value
     
     # Hide the label again
-    hide() # or $ReviveLabel.hide() if this script is on the parent HUD
+    status_label.text = "Status: Alive"
+    death_label.hide() # or $ReviveLabel.hide() if this script is on the parent HUD
 
 func _on_revive_button_pressed(event: InputEvent) -> void:
     if event is InputEventMouseButton:
         if event.button_index == MOUSE_BUTTON_LEFT and event.pressed:
             revive_player()
+            
